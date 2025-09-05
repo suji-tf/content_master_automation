@@ -17,7 +17,7 @@ def test_get_product_by_isbn_large_response():
     response = requests.get(api_url, headers=headers)
     print('Response :', response)
     print('Response code :', response.status_code)
-    # assert response.ok
-    # data = response.json()
+    assert response.ok
+    data = response.json()
     # print('Response Data:', data)
     # assert 'id' in data
